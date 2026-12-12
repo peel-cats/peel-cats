@@ -1,0 +1,28 @@
+{
+  "name": "Peel Cats #2189",
+  "description": "2,222 cats in fruit peels. Free mint on Robinhood Chain. Collect every fruit.",
+  "image": "https://peel-cats.github.io/peel-cats/images/rambutan.webp",
+  "external_url": "https://x.com/PeelCats",
+  "attributes": [
+    {
+      "trait_type": "Fruit",
+      "value": "Rambutan"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Background",
+      "value": "Yellow"
+    },
+    {
+      "trait_type": "Expression",
+      "value": "Smile"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Leaf Hat"
+    }
+  ]
+}
